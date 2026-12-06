@@ -9,7 +9,7 @@ by Andrew Brampton ([bramp.net](https://bramp.net)) (c) 2017-2026
 
 [!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/bramp)
 
-[![Report card](https://goreportcard.com/badge/bramp.net/goredirects)](https://goreportcard.com/report/bramp.net/goredirects) [![GoDoc](https://godoc.org/bramp.net/goredirects?status.svg)](https://godoc.org/bramp.net/goredirects)
+[![Test](https://github.com/bramp/goredirects/actions/workflows/test.yml/badge.svg)](https://github.com/bramp/goredirects/actions/workflows/test.yml) [![Report card](https://goreportcard.com/badge/bramp.net/goredirects)](https://goreportcard.com/report/bramp.net/goredirects) [![Go Reference](https://pkg.go.dev/badge/bramp.net/goredirects.svg)](https://pkg.go.dev/bramp.net/goredirects)
 
 ---
 
